@@ -1,0 +1,6 @@
+{
+  "name": "Cromatina 3D: Tour Interativo",
+  "description": "Explore a organização tridimensional do DNA e os níveis de compactação da cromatina em um infográfico interativo de alta fidelidade citogenética e celular.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
